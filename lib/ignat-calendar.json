@@ -1,0 +1,3968 @@
+{
+  "start": "2026-12-01",
+  "finish": "2027-06-19",
+  "theoryEnd": "2027-05-31",
+  "lessons": [
+    {
+      "lessonId": "F006",
+      "day": "2026-12-01",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 1
+    },
+    {
+      "lessonId": "K03",
+      "day": "2026-12-01",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 2
+    },
+    {
+      "lessonId": "F007",
+      "day": "2026-12-02",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 6
+    },
+    {
+      "lessonId": "F008",
+      "day": "2026-12-03",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 7
+    },
+    {
+      "lessonId": "M003",
+      "day": "2026-12-03",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 8
+    },
+    {
+      "lessonId": "K04",
+      "day": "2026-12-04",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 9
+    },
+    {
+      "lessonId": "F009",
+      "day": "2026-12-04",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 10
+    },
+    {
+      "lessonId": "F011",
+      "day": "2026-12-05",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 11
+    },
+    {
+      "lessonId": "K05",
+      "day": "2026-12-07",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 15
+    },
+    {
+      "lessonId": "F010",
+      "day": "2026-12-07",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 16,
+      "requires": [
+        "F009"
+      ]
+    },
+    {
+      "lessonId": "F012",
+      "day": "2026-12-08",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 17
+    },
+    {
+      "lessonId": "M004",
+      "day": "2026-12-08",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 18
+    },
+    {
+      "lessonId": "F013",
+      "day": "2026-12-09",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 19
+    },
+    {
+      "lessonId": "M005",
+      "day": "2026-12-09",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 20
+    },
+    {
+      "lessonId": "M002",
+      "day": "2026-12-10",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 21
+    },
+    {
+      "lessonId": "K06",
+      "day": "2026-12-11",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 22
+    },
+    {
+      "lessonId": "F014",
+      "day": "2026-12-11",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 23
+    },
+    {
+      "lessonId": "F015",
+      "day": "2026-12-12",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 24
+    },
+    {
+      "lessonId": "K07",
+      "day": "2026-12-12",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 25
+    },
+    {
+      "lessonId": "K08",
+      "day": "2026-12-14",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 28
+    },
+    {
+      "lessonId": "F016",
+      "day": "2026-12-15",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 30
+    },
+    {
+      "lessonId": "K09",
+      "day": "2026-12-15",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 31
+    },
+    {
+      "lessonId": "F017",
+      "day": "2026-12-16",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 32
+    },
+    {
+      "lessonId": "M027",
+      "day": "2026-12-16",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 33,
+      "requires": [
+        "M003"
+      ]
+    },
+    {
+      "lessonId": "M033",
+      "day": "2026-12-17",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 34,
+      "requires": [
+        "M027"
+      ]
+    },
+    {
+      "lessonId": "M007",
+      "day": "2026-12-18",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 35
+    },
+    {
+      "lessonId": "F018",
+      "day": "2026-12-19",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 36
+    },
+    {
+      "lessonId": "K10",
+      "day": "2026-12-19",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 37
+    },
+    {
+      "lessonId": "M000",
+      "day": "2026-12-21",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 40
+    },
+    {
+      "lessonId": "M006",
+      "day": "2026-12-22",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 42
+    },
+    {
+      "lessonId": "F019",
+      "day": "2026-12-23",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 44
+    },
+    {
+      "lessonId": "M008",
+      "day": "2026-12-23",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 45
+    },
+    {
+      "lessonId": "F020",
+      "day": "2026-12-24",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 46
+    },
+    {
+      "lessonId": "K11",
+      "day": "2026-12-24",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 47
+    },
+    {
+      "lessonId": "F021",
+      "day": "2026-12-25",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 48
+    },
+    {
+      "lessonId": "K12",
+      "day": "2026-12-26",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 49
+    },
+    {
+      "lessonId": "F022",
+      "day": "2026-12-28",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 53
+    },
+    {
+      "lessonId": "M009",
+      "day": "2026-12-28",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 54
+    },
+    {
+      "lessonId": "F023",
+      "day": "2026-12-29",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 55
+    },
+    {
+      "lessonId": "F024",
+      "day": "2026-12-30",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 56
+    },
+    {
+      "lessonId": "F025",
+      "day": "2027-01-04",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 59
+    },
+    {
+      "lessonId": "K13",
+      "day": "2027-01-04",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 60
+    },
+    {
+      "lessonId": "M014",
+      "day": "2027-01-07",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 62
+    },
+    {
+      "lessonId": "F026",
+      "day": "2027-01-08",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 63
+    },
+    {
+      "lessonId": "M011",
+      "day": "2027-01-11",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 67
+    },
+    {
+      "lessonId": "F027",
+      "day": "2027-01-12",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 68
+    },
+    {
+      "lessonId": "M010",
+      "day": "2027-01-12",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 69
+    },
+    {
+      "lessonId": "F028",
+      "day": "2027-01-13",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 70
+    },
+    {
+      "lessonId": "K14",
+      "day": "2027-01-13",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 71
+    },
+    {
+      "lessonId": "K15",
+      "day": "2027-01-15",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 73
+    },
+    {
+      "lessonId": "F029",
+      "day": "2027-01-16",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 75
+    },
+    {
+      "lessonId": "M013",
+      "day": "2027-01-16",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 76
+    },
+    {
+      "lessonId": "K16",
+      "day": "2027-01-18",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 78
+    },
+    {
+      "lessonId": "K17",
+      "day": "2027-01-19",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 79
+    },
+    {
+      "lessonId": "F030",
+      "day": "2027-01-20",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 80
+    },
+    {
+      "lessonId": "F031",
+      "day": "2027-01-21",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 82
+    },
+    {
+      "lessonId": "M016",
+      "day": "2027-01-21",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 83
+    },
+    {
+      "lessonId": "K18",
+      "day": "2027-01-23",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 84
+    },
+    {
+      "lessonId": "F032",
+      "day": "2027-01-25",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 87
+    },
+    {
+      "lessonId": "M015",
+      "day": "2027-01-25",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 88
+    },
+    {
+      "lessonId": "M017",
+      "day": "2027-01-28",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 92
+    },
+    {
+      "lessonId": "M059",
+      "day": "2027-01-28",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 94,
+      "requires": [
+        "K10"
+      ]
+    },
+    {
+      "lessonId": "F033",
+      "day": "2027-01-29",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 95
+    },
+    {
+      "lessonId": "M028",
+      "day": "2027-01-30",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 96
+    },
+    {
+      "lessonId": "F034",
+      "day": "2027-02-01",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 98
+    },
+    {
+      "lessonId": "M018",
+      "day": "2027-02-01",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 99
+    },
+    {
+      "lessonId": "F035",
+      "day": "2027-02-02",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 101
+    },
+    {
+      "lessonId": "M021",
+      "day": "2027-02-02",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 102
+    },
+    {
+      "lessonId": "M020",
+      "day": "2027-02-04",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 104
+    },
+    {
+      "lessonId": "F036",
+      "day": "2027-02-05",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 106
+    },
+    {
+      "lessonId": "F037",
+      "day": "2027-02-06",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 108
+    },
+    {
+      "lessonId": "M023",
+      "day": "2027-02-06",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 109
+    },
+    {
+      "lessonId": "M034",
+      "day": "2027-02-08",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 113
+    },
+    {
+      "lessonId": "F038",
+      "day": "2027-02-09",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 114
+    },
+    {
+      "lessonId": "M022",
+      "day": "2027-02-09",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 115
+    },
+    {
+      "lessonId": "F039",
+      "day": "2027-02-10",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 116
+    },
+    {
+      "lessonId": "M024",
+      "day": "2027-02-11",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 118
+    },
+    {
+      "lessonId": "M025",
+      "day": "2027-02-12",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 119
+    },
+    {
+      "lessonId": "F040",
+      "day": "2027-02-13",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 120
+    },
+    {
+      "lessonId": "M026",
+      "day": "2027-02-16",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 125
+    },
+    {
+      "lessonId": "F041",
+      "day": "2027-02-17",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 126
+    },
+    {
+      "lessonId": "F042",
+      "day": "2027-02-18",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 127
+    },
+    {
+      "lessonId": "M029",
+      "day": "2027-02-19",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 129
+    },
+    {
+      "lessonId": "F043",
+      "day": "2027-02-22",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 133
+    },
+    {
+      "lessonId": "M012",
+      "day": "2027-02-22",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 134
+    },
+    {
+      "lessonId": "M030",
+      "day": "2027-02-24",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 136
+    },
+    {
+      "lessonId": "F044",
+      "day": "2027-02-25",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 137
+    },
+    {
+      "lessonId": "F045",
+      "day": "2027-02-26",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 139
+    },
+    {
+      "lessonId": "M031",
+      "day": "2027-02-26",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 140
+    },
+    {
+      "lessonId": "M032",
+      "day": "2027-02-27",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 141
+    },
+    {
+      "lessonId": "F046",
+      "day": "2027-03-01",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 145
+    },
+    {
+      "lessonId": "F047",
+      "day": "2027-03-02",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 147
+    },
+    {
+      "lessonId": "M035",
+      "day": "2027-03-02",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 148
+    },
+    {
+      "lessonId": "M039",
+      "day": "2027-03-03",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 149
+    },
+    {
+      "lessonId": "F093",
+      "day": "2027-03-03",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 150,
+      "requires": [
+        "F018"
+      ]
+    },
+    {
+      "lessonId": "M037",
+      "day": "2027-03-04",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 151
+    },
+    {
+      "lessonId": "M036",
+      "day": "2027-03-05",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 152
+    },
+    {
+      "lessonId": "F048",
+      "day": "2027-03-06",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 154,
+      "requires": [
+        "F047"
+      ]
+    },
+    {
+      "lessonId": "M038",
+      "day": "2027-03-08",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 158
+    },
+    {
+      "lessonId": "F094",
+      "day": "2027-03-08",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 161,
+      "requires": [
+        "F041"
+      ]
+    },
+    {
+      "lessonId": "F049",
+      "day": "2027-03-09",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 162
+    },
+    {
+      "lessonId": "M040",
+      "day": "2027-03-09",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 163
+    },
+    {
+      "lessonId": "F050",
+      "day": "2027-03-10",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 164
+    },
+    {
+      "lessonId": "M041",
+      "day": "2027-03-11",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 166
+    },
+    {
+      "lessonId": "F097",
+      "day": "2027-03-11",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 167,
+      "requires": [
+        "F041"
+      ]
+    },
+    {
+      "lessonId": "F051",
+      "day": "2027-03-12",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 168
+    },
+    {
+      "lessonId": "M043",
+      "day": "2027-03-12",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 169
+    },
+    {
+      "lessonId": "F052",
+      "day": "2027-03-13",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 170
+    },
+    {
+      "lessonId": "F053",
+      "day": "2027-03-15",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 173
+    },
+    {
+      "lessonId": "M044",
+      "day": "2027-03-15",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 174
+    },
+    {
+      "lessonId": "F054",
+      "day": "2027-03-16",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 175
+    },
+    {
+      "lessonId": "F055",
+      "day": "2027-03-17",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 176
+    },
+    {
+      "lessonId": "F056",
+      "day": "2027-03-18",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 179
+    },
+    {
+      "lessonId": "F057",
+      "day": "2027-03-19",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 181
+    },
+    {
+      "lessonId": "F058",
+      "day": "2027-03-20",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 182
+    },
+    {
+      "lessonId": "F059",
+      "day": "2027-03-22",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 185
+    },
+    {
+      "lessonId": "F060",
+      "day": "2027-03-23",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 189
+    },
+    {
+      "lessonId": "M048",
+      "day": "2027-03-23",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 190
+    },
+    {
+      "lessonId": "F061",
+      "day": "2027-03-24",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 191
+    },
+    {
+      "lessonId": "M046",
+      "day": "2027-03-24",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 192
+    },
+    {
+      "lessonId": "F062",
+      "day": "2027-03-25",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 193
+    },
+    {
+      "lessonId": "F063",
+      "day": "2027-03-26",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 195
+    },
+    {
+      "lessonId": "F064",
+      "day": "2027-03-27",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 198,
+      "possibleMatch": "F065"
+    },
+    {
+      "lessonId": "F085",
+      "day": "2027-03-28",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 200,
+      "requires": [
+        "F008"
+      ]
+    },
+    {
+      "lessonId": "F065",
+      "day": "2027-03-29",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 201,
+      "possibleMatch": "F064"
+    },
+    {
+      "lessonId": "M045",
+      "day": "2027-03-29",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 202
+    },
+    {
+      "lessonId": "F066",
+      "day": "2027-03-30",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 204
+    },
+    {
+      "lessonId": "M047",
+      "day": "2027-03-30",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 205
+    },
+    {
+      "lessonId": "F067",
+      "day": "2027-03-31",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 206
+    },
+    {
+      "lessonId": "F068",
+      "day": "2027-04-01",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 207
+    },
+    {
+      "lessonId": "F069",
+      "day": "2027-04-02",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 210
+    },
+    {
+      "lessonId": "F070",
+      "day": "2027-04-03",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 212
+    },
+    {
+      "lessonId": "M049",
+      "day": "2027-04-03",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 213
+    },
+    {
+      "lessonId": "F071",
+      "day": "2027-04-05",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 215
+    },
+    {
+      "lessonId": "M054",
+      "day": "2027-04-05",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 216
+    },
+    {
+      "lessonId": "F072",
+      "day": "2027-04-06",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 217
+    },
+    {
+      "lessonId": "M050",
+      "day": "2027-04-06",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 218
+    },
+    {
+      "lessonId": "F073",
+      "day": "2027-04-07",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 219
+    },
+    {
+      "lessonId": "M051",
+      "day": "2027-04-07",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 220
+    },
+    {
+      "lessonId": "F100",
+      "day": "2027-04-08",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 221
+    },
+    {
+      "lessonId": "M058",
+      "day": "2027-04-08",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 222
+    },
+    {
+      "lessonId": "F074",
+      "day": "2027-04-09",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 223
+    },
+    {
+      "lessonId": "F075",
+      "day": "2027-04-10",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 224
+    },
+    {
+      "lessonId": "F076",
+      "day": "2027-04-12",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 228
+    },
+    {
+      "lessonId": "M053",
+      "day": "2027-04-12",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 229
+    },
+    {
+      "lessonId": "F077",
+      "day": "2027-04-13",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 230
+    },
+    {
+      "lessonId": "F078",
+      "day": "2027-04-14",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 232
+    },
+    {
+      "lessonId": "F079",
+      "day": "2027-04-15",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 234
+    },
+    {
+      "lessonId": "M057",
+      "day": "2027-04-15",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 235
+    },
+    {
+      "lessonId": "F080",
+      "day": "2027-04-16",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 236
+    },
+    {
+      "lessonId": "F081",
+      "day": "2027-04-17",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 238
+    },
+    {
+      "lessonId": "F095",
+      "day": "2027-04-18",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 240,
+      "requires": [
+        "F018"
+      ]
+    },
+    {
+      "lessonId": "F082",
+      "day": "2027-04-19",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 241
+    },
+    {
+      "lessonId": "M055",
+      "day": "2027-04-19",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 242
+    },
+    {
+      "lessonId": "F083",
+      "day": "2027-04-20",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 244
+    },
+    {
+      "lessonId": "M066",
+      "day": "2027-04-20",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 245
+    },
+    {
+      "lessonId": "F084",
+      "day": "2027-04-21",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 246
+    },
+    {
+      "lessonId": "F101",
+      "day": "2027-04-22",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 248
+    },
+    {
+      "lessonId": "F086",
+      "day": "2027-04-23",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 250
+    },
+    {
+      "lessonId": "M061",
+      "day": "2027-04-23",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 251
+    },
+    {
+      "lessonId": "F119",
+      "day": "2027-04-24",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 252
+    },
+    {
+      "lessonId": "F099",
+      "day": "2027-04-25",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 254,
+      "requires": [
+        "F054"
+      ]
+    },
+    {
+      "lessonId": "F089",
+      "day": "2027-04-26",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 255
+    },
+    {
+      "lessonId": "F087",
+      "day": "2027-04-27",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 259
+    },
+    {
+      "lessonId": "F102",
+      "day": "2027-04-28",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 261
+    },
+    {
+      "lessonId": "F111",
+      "day": "2027-04-29",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 264
+    },
+    {
+      "lessonId": "F103",
+      "day": "2027-04-29",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 265,
+      "requires": [
+        "F076"
+      ]
+    },
+    {
+      "lessonId": "F088",
+      "day": "2027-04-30",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 266
+    },
+    {
+      "lessonId": "M065",
+      "day": "2027-04-30",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 267
+    },
+    {
+      "lessonId": "F091",
+      "day": "2027-05-01",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 268
+    },
+    {
+      "lessonId": "M060",
+      "day": "2027-05-01",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 269
+    },
+    {
+      "lessonId": "F113",
+      "day": "2027-05-03",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 271
+    },
+    {
+      "lessonId": "F092",
+      "day": "2027-05-04",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 275
+    },
+    {
+      "lessonId": "F096",
+      "day": "2027-05-05",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 277
+    },
+    {
+      "lessonId": "F090",
+      "day": "2027-05-05",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 278,
+      "requires": [
+        "F061",
+        "F072"
+      ]
+    },
+    {
+      "lessonId": "F123",
+      "day": "2027-05-06",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 279
+    },
+    {
+      "lessonId": "F106",
+      "day": "2027-05-06",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 280,
+      "requires": [
+        "F028"
+      ]
+    },
+    {
+      "lessonId": "F125",
+      "day": "2027-05-07",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 281
+    },
+    {
+      "lessonId": "M069",
+      "day": "2027-05-07",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 282
+    },
+    {
+      "lessonId": "F112",
+      "day": "2027-05-08",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 283
+    },
+    {
+      "lessonId": "F115",
+      "day": "2027-05-09",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 285,
+      "requires": [
+        "F101",
+        "F102",
+        "F112"
+      ]
+    },
+    {
+      "lessonId": "M063",
+      "day": "2027-05-10",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 286,
+      "requires": [
+        "M055"
+      ]
+    },
+    {
+      "lessonId": "M068",
+      "day": "2027-05-11",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 288
+    },
+    {
+      "lessonId": "F120",
+      "day": "2027-05-12",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 290
+    },
+    {
+      "lessonId": "F132",
+      "day": "2027-05-13",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 292
+    },
+    {
+      "lessonId": "F098",
+      "day": "2027-05-13",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 293,
+      "requires": [
+        "F061"
+      ]
+    },
+    {
+      "lessonId": "M070",
+      "day": "2027-05-14",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 294
+    },
+    {
+      "lessonId": "M067",
+      "day": "2027-05-15",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 297
+    },
+    {
+      "lessonId": "F104",
+      "day": "2027-05-16",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 300,
+      "requires": [
+        "F025"
+      ]
+    },
+    {
+      "lessonId": "F107",
+      "day": "2027-05-18",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 303,
+      "requires": [
+        "F047"
+      ]
+    },
+    {
+      "lessonId": "F114",
+      "day": "2027-05-19",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 305,
+      "requires": [
+        "F047"
+      ]
+    },
+    {
+      "lessonId": "F105",
+      "day": "2027-05-20",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 308,
+      "requires": [
+        "F061"
+      ]
+    },
+    {
+      "lessonId": "F108",
+      "day": "2027-05-21",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 310,
+      "requires": [
+        "F031"
+      ]
+    },
+    {
+      "lessonId": "M056",
+      "day": "2027-05-21",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 311
+    },
+    {
+      "lessonId": "F116",
+      "day": "2027-05-23",
+      "optional": false,
+      "practice": true,
+      "phase": "theory",
+      "sequence": 315,
+      "requires": [
+        "F076"
+      ]
+    },
+    {
+      "lessonId": "M064",
+      "day": "2027-05-24",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 316
+    },
+    {
+      "lessonId": "F109",
+      "day": "2027-05-25",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 318,
+      "requires": [
+        "F072"
+      ]
+    },
+    {
+      "lessonId": "M072",
+      "day": "2027-05-25",
+      "optional": false,
+      "practice": false,
+      "phase": "theory",
+      "sequence": 319
+    },
+    {
+      "lessonId": "F126",
+      "day": "2027-05-26",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 320,
+      "requires": [
+        "F050"
+      ]
+    },
+    {
+      "lessonId": "F121",
+      "day": "2027-05-27",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 322,
+      "requires": [
+        "F076"
+      ]
+    },
+    {
+      "lessonId": "F129",
+      "day": "2027-05-27",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 323
+    },
+    {
+      "lessonId": "F117",
+      "day": "2027-05-28",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 324,
+      "requires": [
+        "F025",
+        "F035"
+      ]
+    },
+    {
+      "lessonId": "F118",
+      "day": "2027-05-28",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 325,
+      "requires": [
+        "F047"
+      ]
+    },
+    {
+      "lessonId": "F110",
+      "day": "2027-05-29",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 327,
+      "requires": [
+        "F072"
+      ]
+    },
+    {
+      "lessonId": "F124",
+      "day": "2027-05-29",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 328,
+      "requires": [
+        "F082"
+      ]
+    },
+    {
+      "lessonId": "F128",
+      "day": "2027-05-31",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 331,
+      "requires": [
+        "F025"
+      ]
+    },
+    {
+      "lessonId": "F130",
+      "day": "2027-05-31",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 332,
+      "requires": [
+        "F119",
+        "F113"
+      ]
+    },
+    {
+      "lessonId": "F122",
+      "day": "2027-06-01",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 333,
+      "requires": [
+        "F035",
+        "F036"
+      ]
+    },
+    {
+      "lessonId": "F127",
+      "day": "2027-06-02",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 335,
+      "requires": [
+        "F120"
+      ]
+    },
+    {
+      "lessonId": "F131",
+      "day": "2027-06-02",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 336,
+      "requires": [
+        "F082"
+      ]
+    },
+    {
+      "lessonId": "F133",
+      "day": "2027-06-03",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 337,
+      "requires": [
+        "F054"
+      ]
+    },
+    {
+      "lessonId": "F137",
+      "day": "2027-06-04",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 339,
+      "requires": [
+        "F031"
+      ]
+    },
+    {
+      "lessonId": "F134",
+      "day": "2027-06-07",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 342,
+      "requires": [
+        "F084",
+        "F086"
+      ]
+    },
+    {
+      "lessonId": "F136",
+      "day": "2027-06-08",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 344,
+      "requires": [
+        "F084",
+        "F086"
+      ]
+    },
+    {
+      "lessonId": "F135",
+      "day": "2027-06-10",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 348,
+      "requires": [
+        "F050"
+      ]
+    },
+    {
+      "lessonId": "F138",
+      "day": "2027-06-12",
+      "optional": false,
+      "practice": true,
+      "phase": "final",
+      "sequence": 352,
+      "requires": [
+        "F018"
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "practice-1",
+      "day": "2026-12-01",
+      "title": "Нарешка · Математика и физика · площадь треугольника и график скорости",
+      "minutes": 20,
+      "subject": "mixed",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "return",
+      "day": "2026-12-01",
+      "title": "Формулы по памяти · Математика и физика",
+      "minutes": 20,
+      "subject": "mixed",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "rus-0",
+      "day": "2026-12-01",
+      "title": "Практикум · Пунктуация",
+      "minutes": 45,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "russian-approved-02",
+      "day": "2026-12-06",
+      "title": "Практикум · Орфография: безударные гласные, приставки, суффиксы (тест + ошибки)",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-01",
+      "day": "2026-12-06",
+      "title": "Банк «Школково» · Математика · КМБ №4. Линейная функция, пучок прямых. Системы уравнений и задачи с параметром",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "K04"
+      ]
+    },
+    {
+      "id": "weekly-physics-01",
+      "day": "2026-12-06",
+      "title": "Банк «Школково» · Физика · Динамика. Первая часть",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F011"
+      ]
+    },
+    {
+      "id": "approved-optional-001",
+      "day": "2026-12-07",
+      "title": "☆ По силам · Модули, знаки и неравенства",
+      "minutes": 60,
+      "subject": "math",
+      "detail": "Дополнительно, если осталось время и силы. При появлении уникального вебинара или незакрытого ДЗ это окно можно освободить.",
+      "optional": true,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-02",
+      "day": "2026-12-13",
+      "title": "Квиз «Школково» · Математика · КМБ №4. Линейная функция, пучок прямых. Системы уравнений и задачи с параметром",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "K04"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "weekly-physics-02",
+      "day": "2026-12-13",
+      "title": "Банк «Школково» · Физика · Динамика. Подвижный и неподвижный блок. Кинематические связи - 1",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F015"
+      ]
+    },
+    {
+      "id": "russian-approved-03",
+      "day": "2026-12-14",
+      "title": "Практикум · Сочинение ЕГЭ: формулировка проблемы и комментарий",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-03",
+      "day": "2026-12-20",
+      "title": "Банк «Школково» · Математика · КМБ №10. Квадратичная функция. Теорема Безу. Теорема Виета. Метод гвоздей. Задачи с параметром",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "K10"
+      ]
+    },
+    {
+      "id": "weekly-physics-03",
+      "day": "2026-12-20",
+      "title": "Квиз «Школково» · Физика · Динамика. Подвижный и неподвижный блок. Кинематические связи - 1",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F015"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "russian-approved-04",
+      "day": "2026-12-21",
+      "title": "Практикум · Орфография: Н/НН, НЕ/НИ, слитное и раздельное написание",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-physics-04",
+      "day": "2026-12-22",
+      "title": "Банк «Школково» · Физика · Динамика. Сложные конструкции из нескольких тел. Сложная динамика",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F018"
+      ]
+    },
+    {
+      "id": "weekly-math-04",
+      "day": "2026-12-26",
+      "title": "Квиз «Школково» · Математика · КМБ №10. Квадратичная функция. Теорема Безу. Теорема Виета. Метод гвоздей. Задачи с параметром",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "K10"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "russian-approved-05",
+      "day": "2026-12-27",
+      "title": "Практикум · Пунктуация: запятые в простом и осложнённом предложении",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "russian-approved-06",
+      "day": "2026-12-27",
+      "title": "Практикум · Сочинение ЕГЭ: позиция автора и собственная позиция",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-05",
+      "day": "2027-01-03",
+      "title": "Банк «Школково» · Математика · Планиметрия №1/18 — вебинар 1. Треугольник, параллелограмм, теорема Фалеса",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M009"
+      ]
+    },
+    {
+      "id": "weekly-physics-05",
+      "day": "2027-01-03",
+      "title": "Квиз «Школково» · Физика · Работа, мощность, энергия. Первая часть",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F021"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "russian-approved-07",
+      "day": "2027-01-06",
+      "title": "Практикум · Пунктуация: СПП, стык союзов, вводные слова",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "approved-optional-002",
+      "day": "2027-01-08",
+      "title": "☆ По силам · Параметры и квадратная функция",
+      "minutes": 60,
+      "subject": "math",
+      "detail": "Дополнительно, если осталось время и силы. При появлении уникального вебинара или незакрытого ДЗ это окно можно освободить.",
+      "optional": true,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-math-01",
+      "day": "2027-01-09",
+      "title": "Пробник №1 (базовый срез ВПЛ) · тематический",
+      "minutes": 235,
+      "subject": "math",
+      "detail": "Тематический срез. Реши задания по пройденному и отмечай остальные «Ещё не изучал». Запиши первичные баллы по задачам.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-math-01",
+      "day": "2027-01-10",
+      "title": "Разбор · Пробник №1 (базовый срез ВПЛ)",
+      "minutes": 90,
+      "subject": "math",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-06",
+      "day": "2027-01-10",
+      "title": "Квиз «Школково» · Математика · Планиметрия №1/18 — вебинар 1. Треугольник, параллелограмм, теорема Фалеса",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M009"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "weekly-physics-06",
+      "day": "2027-01-10",
+      "title": "Банк «Школково» · Физика · Как решать задачи на статику?",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F026"
+      ]
+    },
+    {
+      "id": "weekly-physics-07",
+      "day": "2027-01-14",
+      "title": "Квиз «Школково» · Физика · ЗСиИЭ в механике. Система тел. Вторая часть - 3",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F025"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "russian-approved-08",
+      "day": "2027-01-15",
+      "title": "Практикум · Грамматические и речевые нормы (задания №7–8)",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "fipi-2027-math-12-practice",
+      "day": "2027-01-17",
+      "title": "Банк «Школково» · Экстремумы через производную · №12",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Возьми новые задачи №12 из банка «Школково»: найди область определения, критические точки и проверь границы. Запиши самостоятельный результат.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M014"
+      ]
+    },
+    {
+      "id": "mock-physics-01",
+      "day": "2027-01-20",
+      "title": "Пробник №1 (механика + МКТ) · тематический",
+      "minutes": 235,
+      "subject": "physics",
+      "detail": "Тематический срез. Реши задания по пройденному и отмечай остальные «Ещё не изучал». Запиши первичные баллы по задачам.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-physics-01",
+      "day": "2027-01-21",
+      "title": "Разбор · Пробник №1 (механика + МКТ)",
+      "minutes": 90,
+      "subject": "physics",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-08",
+      "day": "2027-01-24",
+      "title": "Квиз «Школково» · Математика · Планиметрия №1/18 — вебинар 3. Подобие треугольников",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M013"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "weekly-physics-08",
+      "day": "2027-01-24",
+      "title": "Банк «Школково» · Физика · Давление. Гидростатика. Сила Архимеда. Вторая часть",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F031"
+      ]
+    },
+    {
+      "id": "russian-approved-09",
+      "day": "2027-01-26",
+      "title": "Практикум · Текстовый анализ и средства выразительности (задания №22–26)",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-physics-09",
+      "day": "2027-01-27",
+      "title": "Квиз «Школково» · Физика · Давление, гидростатика, сила Архимеда. Первая часть",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F030"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "mock-russian-01",
+      "day": "2027-01-28",
+      "title": "Пробник №1 (полный вариант)",
+      "minutes": 210,
+      "subject": "russian",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "approved-optional-003",
+      "day": "2027-01-29",
+      "title": "☆ По силам · Параметры и квадратная функция",
+      "minutes": 60,
+      "subject": "math",
+      "detail": "Дополнительно, если осталось время и силы. При появлении уникального вебинара или незакрытого ДЗ это окно можно освободить.",
+      "optional": true,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-russian-01",
+      "day": "2027-01-29",
+      "title": "Разбор · Пробник №1 (полный вариант)",
+      "minutes": 75,
+      "subject": "russian",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-09",
+      "day": "2027-01-31",
+      "title": "Банк «Школково» · Математика · Тригонометрия №7–8, №14 — вебинар 4. Элементарные тригонометрические уравнения, прототипы",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M028"
+      ]
+    },
+    {
+      "id": "russian-approved-10",
+      "day": "2027-02-01",
+      "title": "Практикум · Сочинение ЕГЭ: тренировка по тексту о памяти и выборе",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "russian-approved-11",
+      "day": "2027-02-04",
+      "title": "Практикум · Комбинированная орфография и пунктуация (работа над ошибками)",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-math-02",
+      "day": "2027-02-05",
+      "title": "Пробник №2 · тематический",
+      "minutes": 235,
+      "subject": "math",
+      "detail": "Тематический срез. Реши задания по пройденному и отмечай остальные «Ещё не изучал». Запиши первичные баллы по задачам.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-math-02",
+      "day": "2027-02-06",
+      "title": "Разбор · Пробник №2",
+      "minutes": 90,
+      "subject": "math",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-10",
+      "day": "2027-02-07",
+      "title": "Квиз «Школково» · Математика · Тригонометрия №7–8, №14 — вебинар 4. Элементарные тригонометрические уравнения, прототипы",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M028"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "weekly-physics-10",
+      "day": "2027-02-07",
+      "title": "Банк «Школково» · Физика · Молекулярно-кинетическая теория. Газовые законы",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F037"
+      ]
+    },
+    {
+      "id": "weekly-physics-11",
+      "day": "2027-02-08",
+      "title": "Квиз «Школково» · Физика · Гармонические колебания. Вторая часть",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F034"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "mock-physics-02",
+      "day": "2027-02-13",
+      "title": "Пробник №2 (с электродинамикой) · тематический",
+      "minutes": 235,
+      "subject": "physics",
+      "detail": "Тематический срез. Реши задания по пройденному и отмечай остальные «Ещё не изучал». Запиши первичные баллы по задачам.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-physics-02",
+      "day": "2027-02-14",
+      "title": "Разбор · Пробник №2 (с электродинамикой)",
+      "minutes": 90,
+      "subject": "physics",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-11",
+      "day": "2027-02-14",
+      "title": "Банк «Школково» · Математика · Параметры №19 — вебинар 4. Метод хорошего/плохого корня",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M025"
+      ]
+    },
+    {
+      "id": "russian-approved-12",
+      "day": "2027-02-15",
+      "title": "Практикум · Ударения, паронимы и лексические нормы (задания №4–6)",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "approved-optional-004",
+      "day": "2027-02-17",
+      "title": "☆ По силам · Вероятности и прикладные задачи",
+      "minutes": 60,
+      "subject": "math",
+      "detail": "Дополнительно, если осталось время и силы. При появлении уникального вебинара или незакрытого ДЗ это окно можно освободить.",
+      "optional": true,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-math-03",
+      "day": "2027-02-18",
+      "title": "Пробник №3",
+      "minutes": 235,
+      "subject": "math",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-math-03",
+      "day": "2027-02-19",
+      "title": "Разбор · Пробник №3",
+      "minutes": 90,
+      "subject": "math",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-12",
+      "day": "2027-02-21",
+      "title": "Квиз «Школково» · Математика · Параметры №19 — вебинар 4. Метод хорошего/плохого корня",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M025"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "weekly-physics-12",
+      "day": "2027-02-21",
+      "title": "Банк «Школково» · Физика · Термодинамика процесса. Теория",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F042"
+      ]
+    },
+    {
+      "id": "mock-physics-03",
+      "day": "2027-02-25",
+      "title": "Пробник №3",
+      "minutes": 235,
+      "subject": "physics",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-physics-03",
+      "day": "2027-02-26",
+      "title": "Разбор · Пробник №3",
+      "minutes": 90,
+      "subject": "physics",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "russian-approved-13",
+      "day": "2027-02-28",
+      "title": "Практикум · Слитное, раздельное и дефисное написание слов (задание №14)",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-13",
+      "day": "2027-02-28",
+      "title": "Банк «Школково» · Математика · Теория чисел №20 — вебинар 6. Составление уравнений",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M032"
+      ]
+    },
+    {
+      "id": "weekly-physics-13",
+      "day": "2027-02-28",
+      "title": "Квиз «Школково» · Физика · Термодинамика процесса. Теория",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F042"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "mock-math-04",
+      "day": "2027-03-05",
+      "title": "Пробник №4",
+      "minutes": 235,
+      "subject": "math",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-math-04",
+      "day": "2027-03-06",
+      "title": "Разбор · Пробник №4",
+      "minutes": 90,
+      "subject": "math",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-14",
+      "day": "2027-03-07",
+      "title": "Квиз «Школково» · Математика · Теория чисел №20 — вебинар 6. Составление уравнений",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M032"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "weekly-physics-14",
+      "day": "2027-03-07",
+      "title": "Банк «Школково» · Физика · Термодинамика цикла. Вторая часть",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F047"
+      ]
+    },
+    {
+      "id": "weekly-math-15",
+      "day": "2027-03-08",
+      "title": "Банк «Школково» · Математика · Стереометрия №15 — вебинар 6. Решаем №15 с пирамидой",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M036"
+      ]
+    },
+    {
+      "id": "weekly-physics-15",
+      "day": "2027-03-08",
+      "title": "Квиз «Школково» · Физика · Термодинамика цикла. Первая часть",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F046"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "mock-russian-02",
+      "day": "2027-03-10",
+      "title": "Пробник №2",
+      "minutes": 210,
+      "subject": "russian",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-russian-02",
+      "day": "2027-03-11",
+      "title": "Разбор · Пробник №2",
+      "minutes": 75,
+      "subject": "russian",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "russian-approved-14",
+      "day": "2027-03-14",
+      "title": "Практикум · Личные окончания глаголов и суффиксы причастий (задание №12)",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "approved-optional-005",
+      "day": "2027-03-17",
+      "title": "☆ По силам · Делимость и теория чисел",
+      "minutes": 60,
+      "subject": "math",
+      "detail": "Дополнительно, если осталось время и силы. При появлении уникального вебинара или незакрытого ДЗ это окно можно освободить.",
+      "optional": true,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-16",
+      "day": "2027-03-17",
+      "title": "Квиз «Школково» · Математика · Теория чисел №20 — вебинар 7. №19 из ЕГЭ на составление уравнений. Среднее арифметическое",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M040"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "weekly-physics-16",
+      "day": "2027-03-17",
+      "title": "Банк «Школково» · Физика · Влажность, водяной пар. Вторая часть - 2",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F054"
+      ]
+    },
+    {
+      "id": "mock-physics-04",
+      "day": "2027-03-18",
+      "title": "Пробник №4",
+      "minutes": 235,
+      "subject": "physics",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-physics-04",
+      "day": "2027-03-19",
+      "title": "Разбор · Пробник №4",
+      "minutes": 90,
+      "subject": "physics",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "russian-approved-15",
+      "day": "2027-03-21",
+      "title": "Практикум · Пунктуация в БСП и сложных конструкциях (задания №19–21)",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "physics-approved-02",
+      "day": "2027-03-22",
+      "title": "Практикум · Приборы и погрешность: теория по ФИПИ",
+      "minutes": 45,
+      "subject": "physics",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-17",
+      "day": "2027-03-22",
+      "title": "Банк «Школково» · Математика · Тригонометрические уравнения №14 — вебинар 6. Методы решения",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M044"
+      ]
+    },
+    {
+      "id": "approved-optional-006",
+      "day": "2027-03-25",
+      "title": "☆ По силам · Тригонометрическая окружность и уравнения",
+      "minutes": 60,
+      "subject": "math",
+      "detail": "Дополнительно, если осталось время и силы. При появлении уникального вебинара или незакрытого ДЗ это окно можно освободить.",
+      "optional": true,
+      "phase": "theory"
+    },
+    {
+      "id": "russian-approved-16",
+      "day": "2027-03-25",
+      "title": "Практикум · Сочинение ЕГЭ: связка примеров и логика аргументации",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-math-05",
+      "day": "2027-03-26",
+      "title": "Пробник №5",
+      "minutes": 235,
+      "subject": "math",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "physics-approved-03",
+      "day": "2027-03-26",
+      "title": "Практикум · МКТ и термодинамика: утверждения №18",
+      "minutes": 45,
+      "subject": "physics",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-math-05",
+      "day": "2027-03-27",
+      "title": "Разбор · Пробник №5",
+      "minutes": 90,
+      "subject": "math",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-physics-17",
+      "day": "2027-03-27",
+      "title": "Квиз «Школково» · Физика · Электростатика. Электрическое поле. Первая часть",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F058"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "russian-approved-17",
+      "day": "2027-03-29",
+      "title": "Практикум · Итоговый тест по заданиям №1–3 и №22–26 на таймер",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-18",
+      "day": "2027-04-01",
+      "title": "Квиз «Школково» · Математика · Стереометрия №15 — вебинар 8. Метод объёмов, часть 1",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M046"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "weekly-physics-18",
+      "day": "2027-04-01",
+      "title": "Банк «Школково» · Физика · Как правильно перестраивать электрические цепи",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F067"
+      ]
+    },
+    {
+      "id": "mock-physics-05",
+      "day": "2027-04-02",
+      "title": "Пробник №5",
+      "minutes": 235,
+      "subject": "physics",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-physics-05",
+      "day": "2027-04-03",
+      "title": "Разбор · Пробник №5",
+      "minutes": 90,
+      "subject": "physics",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "russian-approved-18",
+      "day": "2027-04-04",
+      "title": "Практикум · Финальное повторение ловушек орфографии и пунктуации",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-math-06",
+      "day": "2027-04-10",
+      "title": "Пробник №6",
+      "minutes": 235,
+      "subject": "math",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-math-06",
+      "day": "2027-04-11",
+      "title": "Разбор · Пробник №6",
+      "minutes": 90,
+      "subject": "math",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-19",
+      "day": "2027-04-11",
+      "title": "Банк «Школково» · Математика · Теория чисел №20 — вебинар 10. №19 из ЕГЭ 2024 и ЕГКР 2025",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M058"
+      ]
+    },
+    {
+      "id": "weekly-physics-19",
+      "day": "2027-04-11",
+      "title": "Квиз «Школково» · Физика · Конденсатор. Что это такое? Теория + Первая часть",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F070"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "weekly-physics-20",
+      "day": "2027-04-13",
+      "title": "Банк «Школково» · Физика · Магнитное поле. Сила Ампера, сила Лоренца. Вторая часть - 2",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F076"
+      ]
+    },
+    {
+      "id": "mock-russian-03",
+      "day": "2027-04-14",
+      "title": "Пробник №3",
+      "minutes": 210,
+      "subject": "russian",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-russian-03",
+      "day": "2027-04-15",
+      "title": "Разбор · Пробник №3",
+      "minutes": 75,
+      "subject": "russian",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-20",
+      "day": "2027-04-16",
+      "title": "Квиз «Школково» · Математика · Теория чисел №20 — вебинар 10. №19 из ЕГЭ 2024 и ЕГКР 2025",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M058"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "math-approved-06",
+      "day": "2027-04-17",
+      "title": "Практикум · Чистота кратких ответов",
+      "minutes": 90,
+      "subject": "math",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "russian-approved-19",
+      "day": "2027-04-19",
+      "title": "Практикум · Предэкзаменационный разбор критериев сочинения и тестовой части",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-physics-21",
+      "day": "2027-04-21",
+      "title": "Квиз «Школково» · Физика · Электромагнитная индукция. Первая часть",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F078"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "mock-physics-06",
+      "day": "2027-04-22",
+      "title": "Пробник №6",
+      "minutes": 235,
+      "subject": "physics",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-physics-06",
+      "day": "2027-04-23",
+      "title": "Разбор · Пробник №6",
+      "minutes": 90,
+      "subject": "physics",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-21",
+      "day": "2027-04-24",
+      "title": "Банк «Школково» · Математика · Неравенства №16 — вебинар 4. Однородные неравенства и метод рационализации для показательных функций",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M061"
+      ]
+    },
+    {
+      "id": "math-approved-05",
+      "day": "2027-04-26",
+      "title": "Практикум · Отработка ошибок пробника №7: 2-я часть (№13, №15, №16)",
+      "minutes": 90,
+      "subject": "math",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "physics-approved-04",
+      "day": "2027-04-26",
+      "title": "Практикум · Вторая часть: механика",
+      "minutes": 90,
+      "subject": "physics",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "physics-approved-06",
+      "day": "2027-04-26",
+      "title": "Практикум · Вторая часть: электрические цепи",
+      "minutes": 90,
+      "subject": "physics",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-math-07",
+      "day": "2027-04-27",
+      "title": "Пробник №7",
+      "minutes": 235,
+      "subject": "math",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-math-07",
+      "day": "2027-04-28",
+      "title": "Разбор · Пробник №7",
+      "minutes": 90,
+      "subject": "math",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-22",
+      "day": "2027-04-28",
+      "title": "Квиз «Школково» · Математика · Теория чисел №20 — вебинар 11. Работа с цифрами числа",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M066"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "weekly-physics-22",
+      "day": "2027-04-28",
+      "title": "Банк «Школково» · Физика · Законы распространения света. Отражение и преломление света. Теория",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F087"
+      ]
+    },
+    {
+      "id": "russian-approved-20",
+      "day": "2027-05-02",
+      "title": "Практикум · Сложные случаи орфографии: корни, приставки, суффиксы (задания №9–12)",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "russian-approved-21",
+      "day": "2027-05-03",
+      "title": "Практикум · Пунктуация в предложениях с разными видами связи (задание №20)",
+      "minutes": 90,
+      "subject": "russian",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-23",
+      "day": "2027-05-03",
+      "title": "Банк «Школково» · Математика · Тригонометрические уравнения №14 — вебинар 7. Задачи из ЕГЭ 2025, 2024, 2023",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M060"
+      ]
+    },
+    {
+      "id": "weekly-physics-23",
+      "day": "2027-05-03",
+      "title": "Квиз «Школково» · Физика · Электромагнитная волна. Шкала электромагнитных волн",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F089"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "mock-physics-07",
+      "day": "2027-05-04",
+      "title": "Пробник №7",
+      "minutes": 235,
+      "subject": "physics",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-physics-07",
+      "day": "2027-05-05",
+      "title": "Разбор · Пробник №7",
+      "minutes": 90,
+      "subject": "physics",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "approved-optional-007",
+      "day": "2027-05-08",
+      "title": "☆ По силам · Модули, знаки и неравенства",
+      "minutes": 60,
+      "subject": "math",
+      "detail": "Дополнительно, если осталось время и силы. При появлении уникального вебинара или незакрытого ДЗ это окно можно освободить.",
+      "optional": true,
+      "phase": "theory"
+    },
+    {
+      "id": "math-approved-02",
+      "day": "2027-05-08",
+      "title": "Практикум · Планиметрия и стереометрия",
+      "minutes": 90,
+      "subject": "math",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "math-approved-04",
+      "day": "2027-05-11",
+      "title": "Практикум · Оформление второй части",
+      "minutes": 90,
+      "subject": "math",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-math-08",
+      "day": "2027-05-12",
+      "title": "Пробник №8",
+      "minutes": 235,
+      "subject": "math",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-math-08",
+      "day": "2027-05-13",
+      "title": "Разбор · Пробник №8",
+      "minutes": 90,
+      "subject": "math",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-24",
+      "day": "2027-05-14",
+      "title": "Квиз «Школково» · Математика · Текстовые задачи №11 — вебинар 1. Движение",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M069"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "weekly-physics-24",
+      "day": "2027-05-14",
+      "title": "Банк «Школково» · Физика · Вся теория по МКТ и Термодинамике для №18 и все утверждения",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F132"
+      ]
+    },
+    {
+      "id": "math-approved-03",
+      "day": "2027-05-15",
+      "title": "Практикум · Параметры и целые числа",
+      "minutes": 90,
+      "subject": "math",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "physics-approved-07",
+      "day": "2027-05-15",
+      "title": "Практикум · Вторая часть: Оптика, измерения и кванты",
+      "minutes": 90,
+      "subject": "physics",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-russian-04",
+      "day": "2027-05-17",
+      "title": "Пробник №4",
+      "minutes": 210,
+      "subject": "russian",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-russian-04",
+      "day": "2027-05-18",
+      "title": "Разбор · Пробник №4",
+      "minutes": 75,
+      "subject": "russian",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "physics-approved-05",
+      "day": "2027-05-19",
+      "title": "Практикум · Вторая часть: МКТ и тепло",
+      "minutes": 90,
+      "subject": "physics",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-physics-25",
+      "day": "2027-05-19",
+      "title": "Квиз «Школково» · Физика · Квантовая механика. Волновая природа материи. Волны Де Бройля. Теория",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "F120"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "mock-physics-08",
+      "day": "2027-05-20",
+      "title": "Пробник №8",
+      "minutes": 235,
+      "subject": "physics",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "mock-check-physics-08",
+      "day": "2027-05-21",
+      "title": "Разбор · Пробник №8",
+      "minutes": 90,
+      "subject": "physics",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "physics-approved-08",
+      "day": "2027-05-22",
+      "title": "Практикум · Отработка ошибок пробников №6–7: качественные и расчётные (№21–26)",
+      "minutes": 90,
+      "subject": "physics",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "theory"
+    },
+    {
+      "id": "weekly-math-25",
+      "day": "2027-05-22",
+      "title": "Банк «Школково» · Математика · Стереометрия №15 — вебинар 10. №15 из ЕГЭ 2024, часть 1",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "theory",
+      "requires": [
+        "M056"
+      ]
+    },
+    {
+      "id": "mock-math-09",
+      "day": "2027-05-24",
+      "title": "Пробник №9",
+      "minutes": 235,
+      "subject": "math",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "final"
+    },
+    {
+      "id": "mock-check-math-09",
+      "day": "2027-05-25",
+      "title": "Разбор · Пробник №9",
+      "minutes": 90,
+      "subject": "math",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "final"
+    },
+    {
+      "id": "weekly-physics-26",
+      "day": "2027-05-28",
+      "title": "Банк «Школково» · Физика · Вся теория по МКТ и Термодинамике для №18 и все утверждения",
+      "minutes": 25,
+      "subject": "physics",
+      "detail": "Возьми новые задания по указанной теме из банка «Школково». Убери уже решавшиеся задания. Сначала реши самостоятельно и укажи источник или ID задач.",
+      "optional": false,
+      "phase": "final",
+      "requires": [
+        "F132"
+      ]
+    },
+    {
+      "id": "weekly-math-26",
+      "day": "2027-05-29",
+      "title": "Квиз «Школково» · Математика · Стереометрия №15 — вебинар 10. №15 из ЕГЭ 2024, часть 1",
+      "minutes": 25,
+      "subject": "math",
+      "detail": "Вернись к пройденной теме спустя неделю. Используй новый квиз «Школково». Если готового квиза нет, собери короткий из новых задач банка. Проверь себя без подсказок и зафиксируй ошибки.",
+      "optional": false,
+      "phase": "final",
+      "requires": [
+        "M056"
+      ],
+      "reviewLagDays": 7
+    },
+    {
+      "id": "math-approved-07",
+      "day": "2027-05-30",
+      "title": "Практикум · Отработка ошибок пробника №8: геометрия и параметры (№14, №17, №18)",
+      "minutes": 90,
+      "subject": "math",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "final"
+    },
+    {
+      "id": "mock-russian-05",
+      "day": "2027-06-06",
+      "title": "Пробник №5 (финальный)",
+      "minutes": 210,
+      "subject": "russian",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "final"
+    },
+    {
+      "id": "mock-check-russian-05",
+      "day": "2027-06-07",
+      "title": "Разбор · Пробник №5 (финальный)",
+      "minutes": 75,
+      "subject": "russian",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "final"
+    },
+    {
+      "id": "mock-math-10",
+      "day": "2027-06-09",
+      "title": "Пробник №10 (финальный)",
+      "minutes": 235,
+      "subject": "math",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "final"
+    },
+    {
+      "id": "physics-approved-10",
+      "day": "2027-06-09",
+      "title": "Практикум · Финальный прогон формул и единиц СИ по всем 5 разделам",
+      "minutes": 90,
+      "subject": "physics",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "final"
+    },
+    {
+      "id": "mock-check-math-10",
+      "day": "2027-06-10",
+      "title": "Разбор · Пробник №10 (финальный)",
+      "minutes": 90,
+      "subject": "math",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "final"
+    },
+    {
+      "id": "mock-physics-09",
+      "day": "2027-06-10",
+      "title": "Пробник №9 (финальный)",
+      "minutes": 235,
+      "subject": "physics",
+      "detail": "Реши свежий полный вариант по формату ФИПИ на время. Зафиксируй первичные баллы и оцени развёрнутые задания по критериям.",
+      "optional": false,
+      "phase": "final"
+    },
+    {
+      "id": "mock-check-physics-09",
+      "day": "2027-06-11",
+      "title": "Разбор · Пробник №9 (финальный)",
+      "minutes": 90,
+      "subject": "physics",
+      "detail": "Отнеси каждую ошибку к невнимательности, пробелу в теме или оформлению. Затем реши новое задание этого типа без подсказки.",
+      "optional": false,
+      "phase": "final"
+    },
+    {
+      "id": "physics-approved-09",
+      "day": "2027-06-13",
+      "title": "Практикум · Тайминг-тренировка 1-й части (№1–20 за 45 минут + разбор)",
+      "minutes": 90,
+      "subject": "physics",
+      "detail": "Пройди короткую самостоятельную практику по теме. Занеси ошибку в журнал и укажи конкретное правило или формулу.",
+      "optional": false,
+      "phase": "final"
+    },
+    {
+      "id": "final-math-fresh",
+      "day": "2027-06-16",
+      "title": "Математика · Новый мини-вариант по ошибкам",
+      "minutes": 60,
+      "subject": "math",
+      "detail": "Повторение по ошибкам последнего пробника. Выбери свежие задачи. Если экзамен назначен раньше, перенеси этот блок на свободный день до него.",
+      "optional": false,
+      "phase": "final"
+    },
+    {
+      "id": "final-physics-fresh",
+      "day": "2027-06-17",
+      "title": "Физика · Новый комплект по ошибкам и оформление",
+      "minutes": 60,
+      "subject": "physics",
+      "detail": "Повторение по ошибкам последнего пробника. Выбери свежие задачи. Если экзамен назначен раньше, перенеси этот блок на свободный день до него.",
+      "optional": false,
+      "phase": "final"
+    },
+    {
+      "id": "final-russian-refresh",
+      "day": "2027-06-18",
+      "title": "Русский · Пунктуация из журнала и вычитка сочинения",
+      "minutes": 60,
+      "subject": "russian",
+      "detail": "Повторение по ошибкам последнего пробника. Выбери свежие задачи. Если экзамен назначен раньше, перенеси этот блок на свободный день до него.",
+      "optional": false,
+      "phase": "final"
+    },
+    {
+      "id": "final-review",
+      "day": "2027-06-19",
+      "title": "Профильные предметы · Формулы по памяти и проверка типичных ошибок",
+      "minutes": 40,
+      "subject": "mixed",
+      "detail": "Повторение по ошибкам последнего пробника. Выбери свежие задачи. Если экзамен назначен раньше, перенеси этот блок на свободный день до него.",
+      "optional": false,
+      "phase": "final"
+    }
+  ],
+  "slots": [
+    {
+      "id": "forecast-math-01",
+      "day": "2027-01-26",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 90,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №2 Векторы — все прототипы из Ященко."
+    },
+    {
+      "id": "forecast-math-02",
+      "day": "2027-02-03",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 103,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №16 Экономическая задача — аннуитетные платежи, Ященко 1–12."
+    },
+    {
+      "id": "forecast-math-03",
+      "day": "2027-02-10",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 117,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №16 Экономическая задача — сложные задачи и оптимизация, Ященко 13–36."
+    },
+    {
+      "id": "forecast-math-04",
+      "day": "2027-02-15",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 124,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №17 Планиметрия — вписанные углы, хорды, секущие, касательные."
+    },
+    {
+      "id": "forecast-math-05",
+      "day": "2027-02-20",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 130,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №14 Стереометрия — тела вращения: конус и цилиндр."
+    },
+    {
+      "id": "forecast-math-06",
+      "day": "2027-02-23",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 135,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №8 Производная — все прототипы №8 из Ященко."
+    },
+    {
+      "id": "forecast-math-07",
+      "day": "2027-03-01",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 146,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №18 Параметры (Графика) — метод xOa, разрывная."
+    },
+    {
+      "id": "forecast-math-08",
+      "day": "2027-03-06",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 155,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №18 Параметры (Графика) — окружность и полуокружность, формула расстояния."
+    },
+    {
+      "id": "forecast-math-09",
+      "day": "2027-03-13",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 171,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №17 Планиметрия — счётная планиметрия и окружности прошлых лет."
+    },
+    {
+      "id": "forecast-math-10",
+      "day": "2027-03-20",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 183,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №14 Стереометрия — сечения шестиугольной призмы."
+    },
+    {
+      "id": "forecast-math-11",
+      "day": "2027-03-22",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 188,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №19 Теория чисел — арифметическая и геометрическая прогрессия."
+    },
+    {
+      "id": "forecast-math-12",
+      "day": "2027-05-10",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 287,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №18 Параметры (Графика) — метод областей, границы от параметра."
+    },
+    {
+      "id": "forecast-math-13",
+      "day": "2027-05-17",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 301,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №17 Планиметрия — свойства ортоцентра и счётная планиметрия."
+    },
+    {
+      "id": "forecast-math-14",
+      "day": "2027-05-18",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 304,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №19 Теория чисел — доли и проценты."
+    },
+    {
+      "id": "forecast-math-15",
+      "day": "2027-05-22",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 312,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №18 Параметры (Графика) — уравнение квадрата, гипербола, макс./мин.."
+    },
+    {
+      "id": "forecast-math-16",
+      "day": "2027-05-26",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 321,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №17 Планиметрия — лемма о трезубце, вписанная и вневписанная окружности."
+    },
+    {
+      "id": "forecast-math-17",
+      "day": "2027-06-01",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 334,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №19 Теория чисел — задачи на игры и сборник Ященко."
+    },
+    {
+      "id": "click-physics-01",
+      "day": "2027-06-03",
+      "title": "Щелчок · Механика",
+      "subject": "physics",
+      "video": 120,
+      "homework": 60,
+      "kind": "click",
+      "sequence": 338,
+      "assumedFormat": "practice",
+      "detail": "Подготовься по ошибкам свежего пробника. Выбери уникальный разбор или реши новый комплект на слабую тему. Если материал освоен, используй окно для оформления и проверки."
+    },
+    {
+      "id": "forecast-math-18",
+      "day": "2027-06-04",
+      "title": "Математика веб",
+      "subject": "math",
+      "video": 150,
+      "homework": 75,
+      "kind": "forecast",
+      "sequence": 340,
+      "assumedFormat": "theory",
+      "detail": "Окно для ещё не опубликованного вебинара. Сверь дату, тему и формат с кабинетом. Выбери уникальную теорию или практику своего курса и привяжи запись; следующая дата отведена под ДЗ. Исторический ориентир: №17 Планиметрия — лемма 255, прямая Симсона, окружность Эйлера."
+    },
+    {
+      "id": "click-math-01",
+      "day": "2027-06-07",
+      "title": "Щелчок · Геометрия и оформление",
+      "subject": "math",
+      "video": 120,
+      "homework": 60,
+      "kind": "click",
+      "sequence": 343,
+      "assumedFormat": "practice",
+      "detail": "Подготовься по ошибкам свежего пробника. Выбери уникальный разбор или реши новый комплект на слабую тему. Если материал освоен, используй окно для оформления и проверки."
+    },
+    {
+      "id": "click-math-02",
+      "day": "2027-06-08",
+      "title": "Щелчок · Уравнения и неравенства",
+      "subject": "math",
+      "video": 120,
+      "homework": 60,
+      "kind": "click",
+      "sequence": 345,
+      "assumedFormat": "practice",
+      "detail": "Подготовься по ошибкам свежего пробника. Выбери уникальный разбор или реши новый комплект на слабую тему. Если материал освоен, используй окно для оформления и проверки."
+    },
+    {
+      "id": "click-physics-02",
+      "day": "2027-06-11",
+      "title": "Щелчок · МКТ и термодинамика",
+      "subject": "physics",
+      "video": 120,
+      "homework": 60,
+      "kind": "click",
+      "sequence": 350,
+      "assumedFormat": "practice",
+      "detail": "Подготовься по ошибкам свежего пробника. Выбери уникальный разбор или реши новый комплект на слабую тему. Если материал освоен, используй окно для оформления и проверки."
+    },
+    {
+      "id": "click-math-03",
+      "day": "2027-06-11",
+      "title": "Щелчок · Параметры и теория чисел",
+      "subject": "math",
+      "video": 120,
+      "homework": 60,
+      "kind": "click",
+      "sequence": 351,
+      "assumedFormat": "practice",
+      "detail": "Подготовься по ошибкам свежего пробника. Выбери уникальный разбор или реши новый комплект на слабую тему. Если материал освоен, используй окно для оформления и проверки."
+    },
+    {
+      "id": "click-physics-03",
+      "day": "2027-06-12",
+      "title": "Щелчок · Цепи и магнетизм",
+      "subject": "physics",
+      "video": 120,
+      "homework": 60,
+      "kind": "click",
+      "sequence": 353,
+      "assumedFormat": "practice",
+      "detail": "Подготовься по ошибкам свежего пробника. Выбери уникальный разбор или реши новый комплект на слабую тему. Если материал освоен, используй окно для оформления и проверки."
+    },
+    {
+      "id": "click-math-04",
+      "day": "2027-06-14",
+      "title": "Щелчок · Краткие ответы и задачи на проценты",
+      "subject": "math",
+      "video": 120,
+      "homework": 60,
+      "kind": "click",
+      "sequence": 355,
+      "assumedFormat": "practice",
+      "detail": "Подготовься по ошибкам свежего пробника. Выбери уникальный разбор или реши новый комплект на слабую тему. Если материал освоен, используй окно для оформления и проверки."
+    },
+    {
+      "id": "click-physics-04",
+      "day": "2027-06-14",
+      "title": "Щелчок · Оптика и кванты",
+      "subject": "physics",
+      "video": 120,
+      "homework": 60,
+      "kind": "click",
+      "sequence": 356,
+      "assumedFormat": "practice",
+      "detail": "Подготовься по ошибкам свежего пробника. Выбери уникальный разбор или реши новый комплект на слабую тему. Если материал освоен, используй окно для оформления и проверки."
+    },
+    {
+      "id": "click-math-05",
+      "day": "2027-06-15",
+      "title": "Щелчок · Задачи с параметром и геометрия",
+      "subject": "math",
+      "video": 120,
+      "homework": 60,
+      "kind": "click",
+      "sequence": 357,
+      "assumedFormat": "practice",
+      "detail": "Подготовься по ошибкам свежего пробника. Выбери уникальный разбор или реши новый комплект на слабую тему. Если материал освоен, используй окно для оформления и проверки."
+    },
+    {
+      "id": "click-physics-05",
+      "day": "2027-06-15",
+      "title": "Щелчок · Задачи второй части",
+      "subject": "physics",
+      "video": 120,
+      "homework": 60,
+      "kind": "click",
+      "sequence": 358,
+      "assumedFormat": "practice",
+      "detail": "Подготовься по ошибкам свежего пробника. Выбери уникальный разбор или реши новый комплект на слабую тему. Если материал освоен, используй окно для оформления и проверки."
+    },
+    {
+      "id": "click-math-06",
+      "day": "2027-06-16",
+      "title": "Щелчок · Слабые места по пробникам",
+      "subject": "math",
+      "video": 120,
+      "homework": 60,
+      "kind": "click",
+      "sequence": 359,
+      "assumedFormat": "practice",
+      "detail": "Подготовься по ошибкам свежего пробника. Выбери уникальный разбор или реши новый комплект на слабую тему. Если материал освоен, используй окно для оформления и проверки."
+    },
+    {
+      "id": "click-physics-06",
+      "day": "2027-06-16",
+      "title": "Щелчок · Слабые места по пробникам",
+      "subject": "physics",
+      "video": 120,
+      "homework": 60,
+      "kind": "click",
+      "sequence": 360,
+      "assumedFormat": "practice",
+      "detail": "Подготовься по ошибкам свежего пробника. Выбери уникальный разбор или реши новый комплект на слабую тему. Если материал освоен, используй окно для оформления и проверки."
+    }
+  ],
+  "summary": {
+    "days": 201,
+    "max": 510,
+    "maxFullWeek": 3015,
+    "dailyTarget": 510,
+    "weeklyTarget": 3120,
+    "tripleDays": 0,
+    "maxSunday": 240,
+    "maxWinter": 310,
+    "sourceCount": 216,
+    "requiredVideo": 216,
+    "optionalVideo": 0,
+    "onDemandVideo": 0,
+    "requiredPractice": 142,
+    "optionalPractice": 7,
+    "above9": 0,
+    "theoryMathForecastFinish": "2027-06-05",
+    "theoryPhysicsForecastFinish": "2027-05-14",
+    "coreMathFinish": "2027-05-26",
+    "corePhysicsFinish": "2027-06-13",
+    "forecastTheoryFinish": "2027-06-13",
+    "forecastFinalFinish": "2027-06-19",
+    "forecastClickMathFinish": "2027-06-17",
+    "forecastClickPhysicsFinish": "2027-06-17"
+  },
+  "forecastAudit": {
+    "revision": "2026-12-02",
+    "mathHistory": {
+      "jan": 21,
+      "feb": 18,
+      "mar": 19,
+      "apr": 16,
+      "totalVisible": 74,
+      "note": "Видимые учебные занятия на скриншотах 2026; без видеоконспектов, мотивационных трансляций и разборов 10 класса. Отдельные неполные строки могут отличаться."
+    },
+    "mathBase": 74,
+    "mathAssumedTheory": 48,
+    "mathAssumedPractice": 26,
+    "mathLow": 69,
+    "mathHigh": 79,
+    "mathWeekly": 4,
+    "mathVideoMinutes": 170,
+    "mathHomeworkMinutes": 75,
+    "clickMath": 16,
+    "clickPhysics": 12,
+    "clickMathLow": 12,
+    "clickMathHigh": 20,
+    "clickPhysicsLow": 12,
+    "clickPhysicsHigh": 16,
+    "clickVideoMinutes": 150,
+    "clickHomeworkMinutes": 60,
+    "notes": [
+      "138 записей по физике — исходное расписание 14.09.2026–23.05.2027, включая записи и уроки; фактический доступ не проверен.",
+      "90 названий по математике — осень/декабрь 2026 и КМБ; январь–май 2027 прогнозируется.",
+      "Математика: исправлены отдельные подписи и даты по скриншотам, M071 — справка, не вебинар. F064/F065 — разные исходные даты и одинаковый заголовок, обе позиции сохранены.",
+      "В 2026 «Щелчок» математики содержал много архивных разборов и повторов; 16 математических и 12 физических окон — бюджет уникальных практик с возможностью замены, не подтверждённый размер программы. По физике сопоставимого календаря «Щелчка» нет."
+    ],
+    "method": {
+      "sourcePhysicsEvents": 138,
+      "sourcePhysicsLive": 95,
+      "sourcePhysicsRecordedLessons": 37,
+      "sourcePhysicsArchive": 6
+    }
+  },
+  "lessonDeadlineModel": "approved-december"
+}

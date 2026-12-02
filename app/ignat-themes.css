@@ -1,0 +1,115 @@
+/* Ten opt-in visual identities. The original light/dark rules are untouched. */
+html[data-theme=olive]{
+ --surface:#eee6d5;--white:#fdf9ed;--card-2:#f4eddd;--ink:#332d22;--muted:#645b48;--muted-2:#766b54;
+ --pine:#5b612b;--pine-deep:#44491d;--green-light:#e7e8ca;--accent:#ddd9ae;--line:#d6ccb5;--line-2:#e9e0cb;--input:#bfb597;
+ --rail:#3c4124;--rail-ink:#f7f1dd;--rail-muted:#dad6ba;--rail-line:#666944;--radius:21px;
+ --hero-bg:#dedcc0;--hero-ink:#323719;--hero-muted:#4b512b;--hero-button:#535b25;--hero-button-ink:#fff;
+ --art:url('/theme-scenes/olive.webp');--scene:url('/theme-scenes/olive.webp');--heading:Georgia,'Times New Roman',serif;--theme-shadow:0 7px 24px #433b2510;
+}
+html[data-theme=winter]{
+ --surface:#dbeae8;--white:#fcfaf0;--card-2:#eef3ea;--ink:#163c46;--muted:#45616a;--muted-2:#53717b;
+ --pine:#a34b39;--pine-deep:#84392a;--green-light:#f5e1d5;--accent:#e6b3a0;--line:#c8d9d7;--line-2:#d9e6e3;--input:#97b8bb;
+ --rail:#264e55;--rail-ink:#f6f7eb;--rail-muted:#c6dfdc;--rail-line:#4a7176;--radius:17px;
+ --hero-bg:#eff5e9;--hero-ink:#173c48;--hero-muted:#3c6269;--hero-button:#a34b39;--hero-button-ink:#fff;--art:url('/theme-scenes/winter.webp');--scene:url('/theme-scenes/winter.webp');--heading:'Trebuchet MS',Arial,sans-serif;--theme-shadow:0 8px 22px #32545b13;
+}
+html[data-theme=ink]{
+ --surface:#f5f4ed;--white:#fffef9;--card-2:#f5f2eb;--ink:#20201e;--muted:#52514b;--muted-2:#665f53;
+ --pine:#8c302b;--pine-deep:#6a211d;--green-light:#f2e6dc;--accent:#d3b8a6;--line:#d8d5cb;--line-2:#e6e3db;--input:#a9a396;
+ --rail:#232522;--rail-ink:#f5f2e8;--rail-muted:#c4c3b9;--rail-line:#484b44;--radius:6px;
+ --hero-bg:#eeece2;--hero-ink:#242421;--hero-muted:#5e514b;--hero-button:#8c302b;--hero-button-ink:#fff;--art:url('/theme-scenes/ink.webp');--scene:url('/theme-scenes/ink.webp');--heading:Georgia,'Times New Roman',serif;--theme-shadow:0 1px 0 #22222210;
+}
+html[data-theme=mountain]{
+ --surface:#e7eae2;--white:#fcfcf6;--card-2:#eff1e8;--ink:#1b3536;--muted:#485d59;--muted-2:#627069;
+ --pine:#28635f;--pine-deep:#174944;--green-light:#dce8df;--accent:#e0b8a5;--line:#cbd7cd;--line-2:#dfe6dc;--input:#a7bbb0;
+ --rail:#163b3f;--rail-ink:#eef3e7;--rail-muted:#c3d6cb;--rail-line:#42615f;--radius:12px;
+ --hero-bg:#e3e8dc;--hero-ink:#183c3a;--hero-muted:#435e55;--hero-button:#28635f;--hero-button-ink:#fff;--art:url('/theme-scenes/mountain.webp');--scene:url('/theme-scenes/mountain.webp');--heading:'Trebuchet MS',Arial,sans-serif;--theme-shadow:0 6px 18px #123b3310;
+}
+html[data-theme=cat]{
+ --surface:#f4eadd;--white:#fffaf1;--card-2:#faf0e4;--ink:#392925;--muted:#69564e;--muted-2:#806459;
+ --pine:#9a473a;--pine-deep:#773128;--green-light:#f5ded2;--accent:#e4c6a9;--line:#e2cebf;--line-2:#eee0d3;--input:#caaea0;
+ --rail:#4b322c;--rail-ink:#fff1e0;--rail-muted:#dfc5ad;--rail-line:#76554b;--radius:24px;
+ --hero-bg:#f4dfcb;--hero-ink:#482a21;--hero-muted:#63483e;--hero-button:#943f33;--hero-button-ink:#fff;--art:url('/theme-scenes/cat.webp');--scene:url('/theme-scenes/cat.webp');--heading:'Trebuchet MS',Arial,sans-serif;--theme-shadow:0 6px 20px #8c594a12;
+}
+html[data-theme=library]{
+ --surface:#e5ddc8;--white:#fbf3df;--card-2:#f0e8d1;--ink:#342b24;--muted:#635748;--muted-2:#75684f;
+ --pine:#3c6046;--pine-deep:#2c4832;--green-light:#e2e8d5;--accent:#d0b881;--line:#d6c9aa;--line-2:#e3d7bb;--input:#b6a584;
+ --rail:#26392d;--rail-ink:#f8efd8;--rail-muted:#d3c9ac;--rail-line:#57634a;--radius:8px;
+ --hero-bg:#e9ddbc;--hero-ink:#303722;--hero-muted:#514b37;--hero-button:#386048;--hero-button-ink:#fff;--art:url('/theme-scenes/library.webp');--scene:url('/theme-scenes/library.webp');--heading:Georgia,'Times New Roman',serif;--theme-shadow:0 4px 15px #43362917;
+}
+html[data-theme=tea]{
+ --surface:#eaf0e4;--white:#fbf9e9;--card-2:#f0f1e0;--ink:#273e2f;--muted:#596952;--muted-2:#626f59;
+ --pine:#52683c;--pine-deep:#3d5229;--green-light:#e3ebce;--accent:#e3c4a8;--line:#d6dec9;--line-2:#e5ead9;--input:#b1bea0;
+ --rail:#485b37;--rail-ink:#f8f5e2;--rail-muted:#dce5c7;--rail-line:#71805a;--radius:27px;
+ --hero-bg:#e2e9cc;--hero-ink:#30482a;--hero-muted:#485f3c;--hero-button:#52683c;--hero-button-ink:#fff;--art:url('/theme-scenes/tea.webp');--scene:url('/theme-scenes/tea.webp');--heading:'Trebuchet MS',Arial,sans-serif;--theme-shadow:0 7px 21px #40573a10;
+}
+html[data-theme=draft]{
+ --surface:#e9eef0;--white:#fbfcfc;--card-2:#f1f5f7;--ink:#23374a;--muted:#4e6170;--muted-2:#5c6f80;
+ --pine:#3d627d;--pine-deep:#2c4b63;--green-light:#dceaf1;--accent:#d4dce5;--line:#cbd9e1;--line-2:#dfe7ea;--input:#a1b4c1;
+ --rail:#253a4d;--rail-ink:#edf5f7;--rail-muted:#bdcfdc;--rail-line:#455b70;--radius:5px;
+ --hero-bg:#e1edf2;--hero-ink:#243e54;--hero-muted:#425c70;--hero-button:#3d627d;--hero-button-ink:#fff;--art:url('/theme-scenes/draft.webp');--scene:url('/theme-scenes/draft.webp');--heading:'Segoe UI',Arial,sans-serif;--theme-shadow:none;
+}
+html[data-theme=night]{
+ color-scheme:dark;
+ --surface:#101f21;--white:#1a2d2c;--card-2:#223837;--ink:#f1ead9;--muted:#c1d3c7;--muted-2:#a4b8ad;
+ --pine:#deb981;--pine-deep:#efcc94;--green-light:#354843;--accent:#d4bb86;--line:#3d5651;--line-2:#34504b;--input:#677f71;
+ --rail:#101d1e;--rail-ink:#efe9d8;--rail-muted:#b8cbbd;--rail-line:#3c514b;--radius:15px;
+ --violet:#d5c8f1;--math-bg:#3b344f;--physics:#9bd8c8;--physics-bg:#294b47;--rus:#edc6a0;--rus-bg:#4c3b2e;--mixed:#c8dca4;--mixed-bg:#344c38;
+ --warn:#f1d299;--warn-bg:#473c2a;--danger:#f0a69c;
+ --hero-bg:#253e3c;--hero-ink:#f8edda;--hero-muted:#ceded4;--hero-button:#debc85;--hero-button-ink:#1d302e;--art:url('/theme-scenes/night.webp');--scene:url('/theme-scenes/night.webp');--heading:Georgia,'Times New Roman',serif;--theme-shadow:0 6px 20px #0003;
+}
+html[data-theme=trail]{
+ --surface:#ece9dc;--white:#fffaf0;--card-2:#f4f0e1;--ink:#283e32;--muted:#526455;--muted-2:#677667;
+ --pine:#47704f;--pine-deep:#31563c;--green-light:#dce9d2;--accent:#e3b29d;--line:#d2dbc9;--line-2:#e4e8d9;--input:#afbea5;
+ --rail:#2e5140;--rail-ink:#f4f5e7;--rail-muted:#d0dec6;--rail-line:#597a5d;--radius:18px;
+ --hero-bg:#e5ebd3;--hero-ink:#2b4a35;--hero-muted:#4e654e;--hero-button:#47704f;--hero-button-ink:#fff;--art:url('/theme-scenes/trail.webp');--scene:url('/theme-scenes/trail.webp');--heading:'Trebuchet MS',Arial,sans-serif;--theme-shadow:0 6px 17px #304e3312;
+}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]){
+ --shadow:var(--theme-shadow);
+}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) :is(.topline h1,.brand strong,.daily-hero h2,.section-title h2,.planner-hero h2,.knowledge-hero h2){font-family:var(--heading);letter-spacing:-.025em}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .rail-section nav a.selected{background:color-mix(in srgb,var(--rail-ink) 14%,var(--rail));color:var(--rail-ink);border-color:var(--rail-line)}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) :is(.rail-section nav a.selected svg,.brand-dot,.milestone>div:first-child,.milestone>strong){color:var(--rail-ink)}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .milestone{background:color-mix(in srgb,var(--rail-muted) 10%,var(--rail))}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) :is(.daily-hero,.planner-hero,.knowledge-hero){background:var(--hero-bg);color:var(--hero-ink);border:1px solid var(--line);box-shadow:var(--shadow)}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .hero-line{display:none}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) :is(.hero-kicker,.hero-count,.daily-hero p,.hero-tags,.hero-label,.planner-hero p,.knowledge-hero p,.planner-hero-number>small,.planner-hero-number>span,.knowledge-hero .eyebrow){color:var(--hero-muted)}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .hero-kicker i{background:var(--pine);box-shadow:none}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) :is(.hero-count,.hero-tags .subject-icon,.knowledge-hero-icon,.hero-outline){background:var(--card-2);color:var(--hero-muted);border-color:var(--line)}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .hero-button{background:var(--hero-button);border-color:var(--hero-button);color:var(--hero-button-ink)}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .hero-button:hover:not(:disabled){background:var(--pine-deep);border-color:var(--pine-deep);color:var(--hero-button-ink)}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .planner-hero-number>strong{color:var(--pine)}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) :is(.daily-quote,.hint,.block-instructions){border-left-color:var(--pine)}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) :is(.tile-meter i,.month-bar i,.month-load i,.legend-fact,.fact-bar,.compare-meter.after i,.reserve-meter>i){background:var(--pine)}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .date-tile.selected .tile-meter i{background:var(--accent)}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .check-label input[type=checkbox]{accent-color:var(--pine)}
+html[data-theme=night] :is(.primary,.date-tile.selected,.check-button[aria-checked=true]){color:#172b28}
+html[data-theme=draft] body{background-image:linear-gradient(#516f8110 1px,transparent 1px),linear-gradient(90deg,#516f8110 1px,transparent 1px);background-size:24px 24px}
+html[data-theme=ink] .daily-hero{border-left:4px solid var(--pine)}
+html[data-theme=cat] .daily-hero,html[data-theme=tea] .daily-hero{border-radius:30px}
+html[data-theme=mountain] .daily-hero,html[data-theme=trail] .daily-hero{border-bottom:3px solid var(--pine)}
+
+/* Same painterly artwork and content hierarchy in both layouts. Images are
+   never used behind readable text. The default themes keep their original hero. */
+.hero-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:13px;width:100%;min-width:0}
+.theme-hero-art{display:none}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .daily-hero:before{display:none}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .daily-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(185px,40%);align-items:stretch;padding:0;gap:0;min-height:225px}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .hero-copy{padding:22px 23px;gap:12px}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .hero-copy h2{font-size:clamp(1.4rem,2.1vw,1.95rem);line-height:1.2;max-width:none}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .hero-count{padding:4px 7px;font-size:.73rem}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .theme-hero-art{display:block;min-width:0;min-height:200px;background:var(--art) center center/cover no-repeat;opacity:1;pointer-events:none}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .daily-hero .hero-top{align-items:flex-start;gap:8px}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .daily-hero .hero-actions{gap:8px}
+html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .daily-quote{border-left-width:3px}
+@media(min-width:761px) and (max-width:1100px){
+ html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .daily-hero{grid-template-columns:minmax(0,1fr) minmax(150px,35%)}
+ html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .hero-copy{padding:18px}
+}
+@media(max-width:760px){
+ html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .daily-hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;gap:0}
+ html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .theme-hero-art{order:-1;min-height:0;aspect-ratio:5/2;width:100%;background-position:center center;background-size:cover}
+ html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .hero-copy{padding:16px;gap:10px}
+ html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .hero-copy h2{font-size:clamp(1.28rem,5.6vw,1.65rem);line-height:1.2}
+ html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .hero-kicker{font-size:.67rem}
+ html:is([data-theme=olive],[data-theme=winter],[data-theme=ink],[data-theme=mountain],[data-theme=cat],[data-theme=library],[data-theme=tea],[data-theme=draft],[data-theme=night],[data-theme=trail]) .hero-actions .button{min-height:42px}
+}

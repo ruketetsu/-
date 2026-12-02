@@ -1,0 +1,52 @@
+import assert from "node:assert/strict";
+import {test} from "node:test";
+import {applyAction,actionSchema,allLessons,emptyWorkspace,lessonMarks,masteryHistorySchema,studyPlan} from "../lib/ignat-core";
+import {buildKnowledge,lessonMastery,masteryQueue} from "../lib/ignat-knowledge";
+import {previewBackup} from "../lib/ignat-backup";
+const start="2026-11-29",reviewDay="2026-12-06";
+const state=emptyWorkspace();
+const lesson=allLessons(state).find(l=>!lessonMarks(state,l).watched)!;
+const prepared={...state,marks:{[lesson.id]:{watched:true,homework:true}}};
+const sample=(solved:number,source:string)=>actionSchema.parse({type:"mastery",id:lesson.id,kind:"sample",solved,total:5,source});
+const repeat=(solved:number,source:string)=>actionSchema.parse({type:"mastery",id:lesson.id,kind:"repeat",solved,total:1,source});
+test("mastery requires homework and a source, not a watch mark alone",()=>{
+  assert.throws(()=>applyAction(state,sample(4,"new bank #1–5"),start),/ДЗ/);
+  assert.throws(()=>actionSchema.parse({type:"mastery",id:lesson.id,kind:"sample",solved:5,total:5,source:" "}));
+  const bad=actionSchema.parse({type:"mastery",id:lesson.id,kind:"sample",solved:2,total:2,source:"new #1–2"});
+  assert.throws(()=>applyAction(prepared,bad,start));
+});
+test("mastery confirms only the specific lesson after fresh sample and spaced repeat",()=>{
+  const first=applyAction(prepared,sample(4,"new bank #1–5"),start);
+  assert.equal(lessonMastery(first,lesson.id).stage,"repeat");
+  assert.equal(lessonMastery(first,lesson.id).due,reviewDay);
+  assert(masteryQueue(first).some(r=>r.lesson.id===lesson.id&&r.due===reviewDay));
+  assert.throws(()=>applyAction(first,repeat(1,"new bank #6"),"2026-12-05"),/Прос|этап|срок/);
+  assert.throws(()=>applyAction(first,repeat(1," NEW BANK #1–5 "),reviewDay),/источник|выборку/);
+  const last=applyAction(first,repeat(1,"new bank #6"),reviewDay);
+  assert.equal(lessonMastery(last,lesson.id).stage,"confirmed");
+  assert(!masteryQueue(last).some(r=>r.lesson.id===lesson.id));
+  assert(!buildKnowledge(last).some(g=>g.status==="independent"));
+});
+test("failed sample or delayed repeat requires a genuinely fresh sample",()=>{
+  const weak=applyAction(prepared,sample(3,"new sample A"),start);
+  assert.equal(lessonMastery(weak,lesson.id).stage,"sample");
+  assert.equal(lessonMastery(weak,lesson.id).due,start);
+  const first=applyAction(weak,sample(4,"new sample B"),start);
+  const wrong=applyAction(first,repeat(0,"new single task C"),reviewDay);
+  assert.equal(lessonMastery(wrong,lesson.id).stage,"sample");
+  assert.throws(()=>applyAction(wrong,repeat(1,"new task D"),"2026-12-13"));
+  const next=applyAction(wrong,sample(5,"new sample E"),reviewDay);
+  assert.equal(lessonMastery(next,lesson.id).due,"2026-12-13");
+  assert.equal(next.mastery![lesson.id].length,4);
+});
+test("backup restores valid history and rejects early, nonfresh or impossible data",()=>{
+  const first=applyAction(prepared,sample(5,"new sample A"),start);
+  const last=applyAction(first,repeat(1,"new task B"),reviewDay);
+  const p=previewBackup(prepared,JSON.stringify(last),false,reviewDay);
+  assert.deepEqual(p.state.mastery,last.mastery);
+  const invalid=structuredClone(last.mastery!);
+  invalid[lesson.id][1].day=start;
+  assert(!masteryHistorySchema.safeParse(invalid[lesson.id]).success);
+  assert.throws(()=>previewBackup(prepared,JSON.stringify({mastery:invalid}),false,reviewDay));
+  assert(!previewBackup(prepared,JSON.stringify(last),false,start).state.mastery?.[lesson.id]);
+});
